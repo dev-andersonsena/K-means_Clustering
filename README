@@ -1,0 +1,27 @@
+Objectives
+After completing this lab you will be able to:
+
+Use scikit-learn's k-means clustering to cluster data
+Apply k-means clustering on a real world data for Customer segmentation
+
+
+Introduction
+K-means is vastly used for clustering in many data science applications. It is especially useful if you need to quickly discover insights from unlabeled data.
+
+Real-world applications of k-means include:
+
+Customer segmentation
+Understanding what website visitors are trying to accomplish
+Pattern recognition
+Feature engineering
+Data compression
+
+
+!pip install numpy
+!pip install pandas
+!pip install matplotlib
+!pip install scikit-learn
+!pip install plotly
+!pip install seaborn
+
+
